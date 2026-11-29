@@ -64,6 +64,13 @@ Open an issue in the Hemingway GitHub repository: https://github.com/andersnoren
 
 == Changelog ==
 
+Version 2.3.5 (2026-11-29)
+-------------------------
+- Fixed the video from the legacy video URL field not showing, due to a misspelled variable (thanks, @Ammaletu).
+- Fixed the previous image link on image attachment pages, which was missing on the last image in a gallery and broken on the first. It now wraps around, like the next image link (thanks again).
+- Removed unused arguments from get_the_archive_description() (thanks again).
+- Tied the Customizer controls to their settings through their IDs instead of the settings argument (thanks again).
+
 Version 2.3.4 (2026-11-03)
 -------------------------
 - Added a copyright notice to the readme.
@@ -575,6 +582,9 @@ Version 1 (2014-01-31)
 
 
 == Upgrade Notice ==
+
+= 2.3.5 =
+Fixes the legacy video field and the previous image link on image attachment pages.
 
 = 2.3.4 =
 Tested with WordPress 7.1. Fixes the block editor styles in the iframed editor and improves keyboard accessibility.
