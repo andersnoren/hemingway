@@ -1,5 +1,14 @@
 # Hemingway
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/hemingway?label=WordPress.org)](https://wordpress.org/themes/hemingway/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/hemingway)](https://wordpress.org/themes/hemingway/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/hemingway)](https://wordpress.org/support/theme/hemingway/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-hemingway.andersnoren.se-1f1f1f)](https://hemingway.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=hemingway)
+
 Hemingway is a clean and beautiful two-column theme for bloggers. It features a responsive design, retina-ready assets, Block Editor support, full-width header image with parallax scrolling effect, custom accent color settings, custom logo upload, and editor styles.
 
 ![Hemingway](https://github.com/andersnoren/hemingway/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Hemingway is a clean and beautiful two-column theme for bloggers. It features a 
 You can download the latest stable release of Hemingway [from WordPress.org](https://wordpress.org/themes/hemingway/).
 
 ## Installing Hemingway
-1. Download the latest stable version of Hemingway through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Hemingway”. You can also download it from [WordPress.org](https://wordpress.org/themes/hemingway/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
@@ -20,7 +29,7 @@ Do you want to support the continued development of Hemingway? You can send me a
 
 ## Requirements
 - WordPress 4.5+
-- PHP 5.4+
+- PHP 5.6+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
 
 ## Resources
